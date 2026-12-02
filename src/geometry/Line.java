@@ -7,7 +7,7 @@ public class Line implements Printable{
         this.pointOne = p1;
         this.pointTwo = p2;
     }
-    public static double dot(Line l1, Line l2){
+    private static double dot(Line l1, Line l2){
         Line stanl1 = standardise(l1);
         Line stanl2 = standardise(l2);
         return stanl1.pointTwo.getX() * stanl2.pointTwo.getX() + stanl1.pointTwo.getY() * stanl2.pointTwo.getY();
@@ -21,7 +21,7 @@ public class Line implements Printable{
         this.pointOne.multiply(scale);
         this.pointTwo.multiply(scale);
     }
-    public static Line standardise(Line l1){
+    public static Line standardise(Line l1){ // Makes the line into a vector with length 1 at the same angle.
         double x = l1.pointOne.getX()-l1.pointTwo.getX();
         double y = l1.pointOne.getY()-l1.pointTwo.getY();
         y /= l1.length();

@@ -1,6 +1,6 @@
 package geometry;
 
-public abstract class Triangle implements Printable{
+public abstract class Triangle implements Printable, HasArea{
     protected Line line1;
     protected Line line2;
     protected Line line3;
